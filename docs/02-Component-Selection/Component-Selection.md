@@ -119,6 +119,7 @@ The following table reflects the optical sensor monitoring subsystem connections
 
 | Major component | Selected candidate | Main reason for selection |
 |---|---|---|
+| **Microcontroller** | Microchip PIC18F57Q43 Curiosity Nano | Serves as the main processing unit, reading the optical sensor and motor feedback signals, processing operating conditions, and controlling the fault indication outputs. |
 | **Optical slot sensor** | Vishay TCST1103 | 3.1 mm slot, through-hole package, suitable for detecting movement through interruption of an infrared beam, and favorable cost. |
 | **Signal conditioning / Operational Amplifier** | Microchip MCP6004-I/P | Compatible with a 5 V supply and provides rail-to-rail input/output capability for conditioning the optical sensor signal. Its actual circuit behavior must be verified. |
 | **5 V Voltage Regulator** | STMicroelectronics L7805CV | Fixed 5 V output, nominal 1.5 A capability, through-hole package, and favorable cost and availability. |
