@@ -18,6 +18,18 @@ The following image shows the back side of the completed PCB layout, including b
 
 ![PCB Bottom Layout](PCB%20Bottom.PNG)
 
+## Physical PCB - Final and Raw
+
+The following pictures show both the completed PCB with its components installed and the raw PCB before assembly. The images provide a comparison of the assembled board and the original fabricated board.
+
+### Final and Raw PCB – Front View
+
+![PCB Top Final and Raw](PCB%20Top%20Final%20and%20Raw.png)
+
+### Final and Raw PCB – Back View
+
+![PCB Bottom Final and Raw](PCB%20Bottom%20Final%20and%20Raw.png)
+
 ## PCB Layout PDF
 
 The complete PCB layout, including both the front and back sides, is available below.
