@@ -31,7 +31,7 @@ This section lists the components used in the Optical Sensor Monitoring subsyste
 | Tactile Pushbutton Switch | 1 | $0.50 | $0.50 | Yes | Omron | B3F-4055 | PRTLA 109 | [Datasheet](https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3f.pdf) | SW1 |
 | PIC Microcontroller Board | 1 | $10.61 | $10.61 | Yes | Microchip Technology | DM164150 | [DigiKey](https://www.digikey.com/en/products/detail/microchip-technology/DM164150/11586705) | [Datasheet](https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ProductDocuments/UserGuides/PIC18F57Q43-Curiosity-Nano-HW-UserGuide-DS40002186B.pdf) | U2 |
 | 2 × 4 Male Pin Header, 2.54 mm Pitch | 1 | $0.25 | $0.25 | Yes | Würth Elektronik | S9169-ND | PRLTA 109 | [Datasheet](https://s3.amazonaws.com/catalogspreads-pdf/PAGE122%20.100%20SBH11%20SERIES%20MALE%20BOX%20HDR%20ST%20RA%20SMT.pdf) | J2 |
-| PCB Test Point, Through-Hole Loop | 3 | $0.28 | $0.84 | No | Keystone Electronics | 1038 | [DigiKey](https://www.digikey.com/en/products/detail/keystone-electronics/1038/315154) | [Datasheet](https://www.keyelco.com/userAssets/file/K75p63.pdf) | TP1, TP2, TP3 |
+| PCB Test Point, Through-Hole Loop | 3 | $0.28 | $0.84 | No | Keystone Electronics | 1038 | PRLTA 109 | [Datasheet](https://www.keyelco.com/userAssets/file/K75p63.pdf) | TP1, TP2, TP3 |
 | Quad Operational Amplifier, DIP-14 | 1 | $0.60 | $0.60 | Yes | Microchip Technology | MCP6004-I/P | [DigiKey](https://www.digikey.com/en/products/detail/microchip-technology/MCP6004-I-P/523060) | [Datasheet](https://ww1.microchip.com/downloads/en/DeviceDoc/MCP6001-1R-1U-2-4-1-MHz-Low-Power-Op-Amp-DS20001733L.pdf) | U1 |
 
 ## Bill of Materials (Image)
