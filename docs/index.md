@@ -49,4 +49,4 @@ The following sections provide additional details about each part of my work:
 5. [Power Budget](https://caross10.github.io/caross10_EGR304_F26.github.io/05-Power-Budget/Power-Budget/) – Power requirements and calculations for the subsystem.
 6. [PCB Design](https://caross10.github.io/caross10_EGR304_F26.github.io/06-PCB/pcb/) – PCB layout, fabrication images, assembly photos, and design files.
 7. [Hardware V2.0](07-Hardware-V2.0/Hardware-V2.0.md) – Proposed hardware improvements and design changes for a future version of the subsystem.
-8. [Resources](08-Resources/Resources.md) – Final MPLAB X project and supporting CAD files.
+8. [Resources](08-Resources/Resources.md) – Final MPLAB X project.
