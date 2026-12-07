@@ -11,4 +11,34 @@ The Optical Sensor Monitoring subsystem is part of Team 101's Automatic Pet Food
 ## Block Diagram 
 ![Individual Block Diagram](Individual%20Block%20Diagram.png)
 
+## How Each Block Meets Product Requirements
 
+**5 V Power Supply and Voltage Regulation**
+
+The voltage regulator provides a stable 5 V supply to the subsystem components. This allows the optical sensor, operational amplifier, and microcontroller to receive the power they need for reliable operation.
+
+**Optical Sensor**
+
+The Vishay TCST1103 detects changes in the optical path as the dispensing mechanism moves. This allows the subsystem to monitor movement and identify situations where the mechanism may not be operating as expected.
+
+**Signal Conditioning**
+
+The MCP6004-I/P operational amplifier conditions the optical sensor output before it reaches the microcontroller. This helps provide a usable signal for the PIC to monitor and process.
+
+**Microcontroller**
+
+The PIC18F57Q43 processes the optical sensor signal through RA1/AN1 and receives motor feedback through RA0. It uses this information to monitor the dispensing mechanism and identify potential faults.
+
+**Fault and Status Indicators**
+
+The red fault LED connected to RD0 alerts the user when an abnormal condition is detected. The debugging LED connected to RD2 provides feedback during testing, while the pushbutton connected to RD1 supports subsystem troubleshooting.
+
+**Team Integration**
+
+The ribbon connector allows the optical monitoring subsystem to communicate with the other team hardware. Receiving motor feedback helps the subsystem monitor dispensing activity as part of the complete automatic pet food dispenser.
+
+## Block Diagram Source Files
+
+The following ZIP contains the original editable draw.io diagram and the final PNG image.
+
+[Download Individual Block Diagram Source Files](Individual_Block_Diagram_Source.zip)
