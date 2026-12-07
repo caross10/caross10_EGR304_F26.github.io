@@ -16,7 +16,7 @@ This section lists the components used in the Optical Sensor Monitoring subsyste
 | **Part Name/Description** | **Qty** | **Unit Cost** | **Total Cost** | **Already Owned?** | **Manufacturer** | **Manufacturer #** | **Vendor Link** | **Datasheet Link** | **Schematic Reference Designators** |
 |:---|:---:|---:|---:|:---:|:---|:---|:---|:---|:---|
 | Optical Slot Sensor, Infrared Emitter and Phototransistor | 2 | $1.48 | $2.96 | No | Vishay Semiconductor | TCST1103-ND | [DigiKey](https://www.digikey.com/en/products/detail/vishay-semiconductor-opto-division/TCST1103/2354847) | [Datasheet](https://www.vishay.com/docs/83764/tcst1103.pdf) | U4 |
-| Fixed 5 V Linear Voltage Regulator | 1 | $0.70 | $0.70 | Yes | STMicroelectronics | LF50CV | [DigiKey](https://www.digikey.com/en/products/detail/stmicroelectronics/L7805ABV/1038560) | [Datasheet](https://www.st.com/resource/en/datasheet/l78.pdf) | U3 |
+| Fixed 5 V Linear Voltage Regulator | 2 | $0.70 | $1.40 | Yes | STMicroelectronics | LF50CV | [DigiKey](https://www.digikey.com/en/products/detail/stmicroelectronics/L7805ABV/1038560) | [Datasheet](https://www.st.com/resource/en/datasheet/l78.pdf) | U3 |
 | 0.8 A Fuse, 5 × 20 mm | 1 | $0.57 | $0.57 | Yes | Littelfuse | 0217.800TXP | PRLTA 109 | [Datasheet](https://www.littelfuse.com/assetdocs/fuse-217-datasheet?assetguid=af55be94-c42e-41b1-ad43-e070e09443fe) | F1 |
 | 5 × 20 mm PCB Fuse Holder | 1 | $0.79 | $0.79 | Yes | Keystone Electronics | 4527 | PRLTA 109 | [Datasheet](https://www.digikey.com/Site/Global/Layouts/DownloadPdf.ashx?pdfUrl=58EA062E57104EF2A563E9CCBE31447D) | 
 | DC Barrel Jack with Switch | 1 | $0.70 | $0.70 | Yes | Same Sky | PJ-102AH | PRLTA 109 | [Datasheet](https://www.sameskydevices.com/product/resource/pj-102ah.pdf) | J1 |
