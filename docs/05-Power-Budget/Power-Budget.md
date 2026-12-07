@@ -14,7 +14,7 @@ The power budget was used to estimate the total current required by the optical 
 
 ## Conclusions
 
-The power budget analysis indicates that the Automatic Pet Feeder's optical sensor monitoring subsystem can operate within the available power capacity of the selected 5V power supply. The estimated current consumption of the components connected to the 5V rail is 203 mA. Including a 25% safety margin, the total required current is 253.75 mA. The L7805CV voltage regulator, rated for up to 1.5 A, provides sufficient current capacity for the subsystem while leaving approximately 1,246.25 mA available. The selected external DC power source, rated at 5 A, also provides ample capacity to support the regulator and connected components. Based on these calculations, the power requirements are within the available supply capacity, with sufficient additional current available for reliable operation and potential future expansion.
+The power budget helped confirm that the optical sensor monitoring subsystem can operate within the available power capacity of the selected supply. By accounting for the current requirements of each component and including additional capacity for variations in operation, I was able to verify that the power supply and voltage regulator are suitable for the circuit. The results also provide a reference for future changes to the design, since any additional components or modifications will need to be considered when evaluating the subsystem's total power requirements. Overall, completing the power budget helped ensure that the electrical requirements were considered before finalizing the hardware.
 
 ## Resources
 
