@@ -111,7 +111,7 @@ The following table reflects the optical sensor monitoring subsystem connections
 | **Debugging LED - 151051RS11000** | RD0 | Output | Digital (5 V, 1 pin) | Provides a visual indicator during testing and debugging. |
 | **Debugging Button - B3F-4055** | RD1 | Input | Digital (5 V, 1 pin) | Provides a button input for testing and debugging. |
 | **Status LED - 151051RS11000** | RD2 | Output | Digital (5 V, 1 pin) | Indicates a potential fault detected by the subsystem. |
-| **Connector 1** | Pin 7 → RA1 | Input | Analog (0–5 V, 1 pin) | Interface to other subsystems. |
+| **Connector 1** | Pin 2 → RA1 | Input | Analog (0–5 V, 1 pin) | Interface to other subsystems. |
 | **Power interface - LM7805CV** | +5 V | Supply | DC power | Supplies the regulated 5 V rail shown in the block diagram. |
 | **Ground interface** | GND | Return | DC power return | Provides the common electrical reference for the connected circuitry. |
 
